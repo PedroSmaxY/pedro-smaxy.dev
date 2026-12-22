@@ -112,9 +112,15 @@
         },
         {
           "title": "Black Hole ASCII",
-          "subtitle": "4D Kerr-Schild Relativistic Simulator in Rust",
-          "description": "Real-time terminal black hole simulator in pure Rust with 24-bit TrueColor and Half-Block rendering, integrating geodesics via RK4 and Doppler beaming. It is the basis for the interactive canvas at the top of this page.",
+          "subtitle": "3D Terminal Black Hole Simulator in Rust",
+          "description": "Side project in pure Rust rendering a real-time black hole directly in the terminal with 4D Kerr-Schild geodesic raymarching, Doppler beaming, Rayon parallelism, and Half-Block/ASCII rendering. It is the basis for the interactive canvas at the top of this page.",
           "image": "/black-hole-project.png",
+          "terminalPreview": [
+            "$ cargo run --release -- --half-block",
+            "integrator: rk4_kerr | threads: rayon_pool",
+            "metric: kerr_schild_4d | mode: 24bit_ansi",
+            "render -> real-time terminal lensing"
+          ],
           "tech": ["Rust", "Rayon", "Terminal UI"],
           "github": "https://github.com/PedroSmaxY/black-hole-ascii-simulation",
           "period": "2026"
