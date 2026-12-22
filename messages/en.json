@@ -40,7 +40,7 @@
       "location": "Petrópolis, RJ · Brazil (UTC-3)",
       "headlinePrefix": "Applied AI, MCP &",
       "headlineEmphasis": "web products.",
-      "description": "I'm a final-year Computer Science student in Brazil building developer tools, workflow automation, and full-stack web applications with Python, TypeScript, and Rust.",
+      "description": "I'm a final-year Computer Science student in Brazil building developer tools, workflow automation, and full-stack web applications with Python and TypeScript, alongside Rust side projects.",
       "projectsLabel": "Explore Projects",
       "contactLabel": "Get in Touch",
       "instrumentTitle": "SIM // KERR_SCHILD_4D.RS",
@@ -72,7 +72,7 @@
         {
           "title": "FinAI Dashboard",
           "subtitle": "Full-Stack Personal Finance & AI Platform",
-          "description": "Capstone project co-built with Deborah Goulart and approved with a 10.0 grade. A personal financial intelligence platform with OFX and CSV import, BYOK Gemini AI integration, tax modules, OCR, data exports, and a suite of 711 automated tests across 133 files. Deployed live as an interactive demo.",
+          "description": "Capstone project co-built with Deborah Goulart and approved with a 10.0 grade. A personal financial intelligence platform with OFX and CSV import, BYOK Gemini AI integration, tax modules, OCR, data exports, and a suite of 711 automated tests across 133 files. Deployed application; access starts at the login screen.",
           "image": "/finai-dashboard.png",
           "terminalPreview": [
             "$ spec-kit --verify finai",
@@ -125,7 +125,7 @@
       "title": "About me.",
       "paragraphs": [
         "I learn best by shipping practical tools in Python, TypeScript, and Rust, from MCP servers and full-stack web applications to terminal simulators. I care about clear, well-tested, maintainable code.",
-        "I'm in the final stretch of my Computer Science degree at Universidade Veiga de Almeida and spent time as a trainee at the junior enterprise Salto Consultoria from April to August 2025, joining team calls to prospect leads. I'm comfortable working in English day to day, from technical documentation to collaborating with distributed teams."
+        "I'm in the final stretch of my Computer Science degree at Universidade Veiga de Almeida and spent time as a trainee at the junior enterprise Salto Consultoria from April to August 2025, joining team calls to prospect leads. I use English day to day for documentation and work conversations."
       ],
       "educationLabel": "Education",
       "educationValue": "Computer Science (exp. mid-2027)",

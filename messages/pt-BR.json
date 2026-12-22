@@ -40,7 +40,7 @@
       "location": "Petrópolis, RJ · Brasil (UTC-3)",
       "headlinePrefix": "IA aplicada, MCP &",
       "headlineEmphasis": "produtos web.",
-      "description": "Sou estudante finalista de Ciência da Computação no Brasil construindo ferramentas para desenvolvedores, automações e aplicações full-stack com Python, TypeScript e Rust.",
+      "description": "Sou estudante finalista de Ciência da Computação no Brasil construindo ferramentas para desenvolvedores, automações e aplicações full-stack com Python e TypeScript, além de projetos paralelos em Rust.",
       "projectsLabel": "Ver Projetos",
       "contactLabel": "Entrar em Contato",
       "instrumentTitle": "SIM // KERR_SCHILD_4D.RS",
@@ -72,7 +72,7 @@
         {
           "title": "FinAI Dashboard",
           "subtitle": "Plataforma Financeira Full-Stack & IA",
-          "description": "Projeto de TCC co-construído com Deborah Goulart e aprovado com conceito 10,0. É uma plataforma de inteligência financeira pessoal com importação de extratos OFX e CSV, IA integrada ao Gemini em modelo BYOK, módulos fiscais, OCR, exportações e uma suíte com 711 testes automatizados em 133 arquivos. A aplicação está no ar como demonstração interativa.",
+          "description": "Projeto de TCC co-construído com Deborah Goulart e aprovado com conceito 10,0. É uma plataforma de inteligência financeira pessoal com importação de extratos OFX e CSV, IA integrada ao Gemini em modelo BYOK, módulos fiscais, OCR, exportações e uma suíte com 711 testes automatizados em 133 arquivos. Aplicação publicada; acesso pela tela de login.",
           "image": "/finai-dashboard.png",
           "terminalPreview": [
             "$ spec-kit --verify finai",
@@ -125,10 +125,10 @@
       "title": "Sobre mim.",
       "paragraphs": [
         "Gosto de aprender construindo ferramentas reais em Python, TypeScript e Rust, desde servidores MCP e aplicações web full-stack até simuladores no terminal. Prefiro código direto, bem testado e fácil de manter.",
-        "Cursei Ciência da Computação na Universidade Veiga de Almeida (em fase final) e participei da empresa júnior Salto Consultoria como trainee entre abril e agosto de 2025, acompanhando calls com a equipe para prospecção de leads. Trabalho bem em inglês no dia a dia, de documentação técnica a conversas com times distribuídos."
+        "Estou na fase final de Ciência da Computação na Universidade Veiga de Almeida e participei da empresa júnior Salto Consultoria como trainee entre abril e agosto de 2025, acompanhando calls com a equipe para prospecção de leads. Uso inglês no dia a dia para documentação e conversas de trabalho."
       ],
       "educationLabel": "Formação",
-      "educationValue": "Ciência da Computação (prev. 2027)",
+      "educationValue": "Ciência da Computação (prev. meados de 2027)",
       "roleLabel": "Disponibilidade",
       "roleValue": "Remoto · UTC-3"
     },
@@ -144,7 +144,7 @@
     },
     "education": {
       "title": "Formação Acadêmica",
-      "cycleLabel": "EM ANDAMENTO // PREVISÃO 2027",
+      "cycleLabel": "EM ANDAMENTO // PREVISÃO MEADOS DE 2027",
       "focusLabel": "Tópicos & Prática",
       "focusAreas": [
         "IA Aplicada & Ferramentas MCP",

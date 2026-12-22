@@ -78,6 +78,9 @@ test("portfolio content contains no forbidden or outdated claims", () => {
     /\bopenpyxl\b/i,
     /\bSelenium\b/i,
     /Seguros Fleet/i,
+    /Insurance Workflow/i,
+    /demonstração interativa/i,
+    /interactive demo/i,
     /—/,
   ];
 
