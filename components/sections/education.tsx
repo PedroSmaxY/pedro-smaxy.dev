@@ -25,7 +25,7 @@ export function Education() {
         "[data-edu-bar]",
         { scaleX: 0 },
         {
-          scaleX: 0.95,
+          scaleX: 0.88,
           duration: 0.85,
           ease: MOTION.ease,
           scrollTrigger: {
@@ -80,12 +80,12 @@ export function Education() {
               <div className="space-y-1.5">
                 <div className="flex items-center justify-between font-mono text-[10px] tracking-wider text-[#9A968E] uppercase tabular-nums">
                   <span>{t("cycleLabel")}</span>
-                  <span className="text-[#FF4D00]">2023 — 2026</span>
+                  <span className="text-[#FF4D00]">2023 - 2027</span>
                 </div>
                 <div className="h-1 w-full bg-[#EDEAE2]/10 overflow-hidden">
                   <div
                     data-edu-bar
-                    style={{ transform: "scaleX(0.95)" }}
+                    style={{ transform: "scaleX(0.88)" }}
                     className="h-full w-full bg-[#FF4D00] origin-left"
                   />
                 </div>

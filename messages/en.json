@@ -1,122 +1,54 @@
 {
   "portfolio": {
     "metadata": {
-      "title": "Pedro Novais | Software Engineer",
-      "description": "Software Engineer in Petrópolis, RJ (Brazil) building AI tools and MCP servers, Rust systems, typed backend APIs, and full-stack web products.",
+      "title": "Pedro Novais | Junior Developer",
+      "description": "Portfolio of Pedro Novais, final-year Computer Science student in Brazil building MCP developer tools, workflow automation, and full-stack web apps with Python and TypeScript.",
       "keywords": [
         "Pedro Novais",
         "Pedro SmaxY",
-        "Software Engineer",
-        "Rust",
+        "Junior Developer",
+        "Python",
         "Model Context Protocol",
         "MCP",
-        "Spec-Driven Development",
-        "Fastify",
-        "Ruby on Rails",
-        "Next.js",
+        "FastMCP",
+        "Gemini",
         "TypeScript",
-        "Petrópolis",
-        "Rio de Janeiro"
+        "Next.js",
+        "React",
+        "Fastify",
+        "MongoDB",
+        "Rust",
+        "Brazil",
+        "Remote"
       ],
       "openGraph": {
-        "title": "Pedro Novais | Software Engineer",
-        "description": "AI tooling (MCP/SDD), Rust systems, typed backend architecture, and full-stack web products.",
+        "title": "Pedro Novais | Applied AI, MCP & Full-Stack",
+        "description": "Projects in Python, Model Context Protocol (MCP), workflow automation, and full-stack web development with TypeScript, Next.js, and Fastify.",
         "siteName": "Pedro Novais"
       }
     },
     "header": {
       "navItems": {
-        "about": "About",
-        "experiences": "Experience",
         "projects": "Projects",
+        "about": "About",
         "skills": "Stack",
         "contact": "Contact"
       }
     },
     "hero": {
-      "role": "Software Engineer",
-      "location": "Petrópolis, RJ · Brazil",
-      "headlinePrefix": "Systems, AI tooling &",
-      "headlineEmphasis": "architecture.",
-      "description": "Building AI tools, MCP servers, Rust systems, typed backend APIs, and full-stack web products.",
-      "downloadLabel": "Download CV",
+      "role": "Junior Developer · Applied AI, MCP & Full-Stack",
+      "location": "Petrópolis, RJ · Brazil (UTC-3)",
+      "headlinePrefix": "Applied AI, MCP &",
+      "headlineEmphasis": "web products.",
+      "description": "I'm a final-year Computer Science student in Brazil building developer tools, workflow automation, and full-stack web applications with Python, TypeScript, and Rust.",
       "projectsLabel": "Explore Projects",
+      "contactLabel": "Get in Touch",
       "instrumentTitle": "SIM // KERR_SCHILD_4D.RS",
       "instrumentHint": "Move cursor to shift gravitational lensing",
       "instrumentHintTouch": "Drag to shift gravitational lensing"
     },
-    "about": {
-      "title": "From low-level systems to shipped products.",
-      "paragraphs": [
-        "I am a Software Engineer focused on AI tooling, Rust systems, backend architecture, and full-stack products. I build practical software with strong foundations in typed APIs, developer tools (MCP and Spec-Driven Development), automation, and performance-oriented systems.",
-        "Currently at MLP Rent, I work on software engineering, automation, and AI agent integrations; previously at ABEPE, I built and maintained Ruby on Rails web applications and introduced AI-assisted workflow automations."
-      ],
-      "educationLabel": "Education",
-      "educationValue": "Computer Science",
-      "roleLabel": "Current Role",
-      "roleValue": "MLP Rent"
-    },
-    "experiences": {
-      "title": "Experience",
-      "items": [
-        {
-          "company": "MLP Rent",
-          "position": "Software Engineer (AI & Automation)",
-          "period": "May 2026 - Present",
-          "location": "Rio de Janeiro, Brazil",
-          "description": [
-            "Implemented Spec-Driven Development (SDD) workflows with detailed technical specs for agent-assisted execution",
-            "Built and integrated internal systems using Model Context Protocol (MCP) and frontier LLMs (Claude, OpenAI)",
-            "Automated operational workflows and internal processes, reducing manual errors and delivery bottlenecks",
-            "Contributed to architecture decisions and standards for AI agent usage"
-          ]
-        },
-        {
-          "company": "Associação Beneficente Pro Esporte - ABEPE",
-          "position": "Software Developer",
-          "period": "October 2025 - August 2026",
-          "location": "Rio de Janeiro, Brazil",
-          "description": [
-            "Developed and maintained web applications with Ruby on Rails following MVC best practices",
-            "Integrated RESTful APIs, designed PostgreSQL / MySQL schemas, and resolved production bugs",
-            "Researched and introduced AI-assisted automations and agent prototypes for internal workflows"
-          ]
-        },
-        {
-          "company": "Salto Consulting",
-          "position": "Project Management & Commercial Analyst",
-          "period": "June 2025 - August 2025",
-          "location": "Rio de Janeiro, Brazil",
-          "description": [
-            "Participated in strategic projects with an integrated view of operations",
-            "Structured flows for client acquisition and tracking",
-            "Supported organizational culture initiatives, corporate values, and marketing campaigns"
-          ]
-        },
-        {
-          "company": "Salto Consulting",
-          "position": "Trainee",
-          "period": "April 2025 - June 2025",
-          "location": "Rio de Janeiro, Brazil",
-          "description": [
-            "Developed project management, consulting, and operations skills",
-            "Supported internal engagement processes and commercial structuring"
-          ]
-        },
-        {
-          "company": "Fleet Insurance",
-          "position": "Automation Developer",
-          "period": "August 2024 - November 2024",
-          "location": "Rio de Janeiro, Brazil",
-          "description": [
-            "Developed a Python automation solution using Pandas, openpyxl, and Selenium",
-            "Reduced time spent on repetitive tasks by 40% and improved processed data accuracy"
-          ]
-        }
-      ]
-    },
     "projects": {
-      "title": "Selected Systems & Projects",
+      "title": "Selected Projects",
       "hint": "Click to inspect",
       "labels": {
         "code": "Repository",
@@ -124,107 +56,118 @@
       },
       "items": [
         {
-          "title": "Black Hole ASCII",
-          "subtitle": "4D Kerr-Schild Geodesic Raymarching in Rust",
-          "description": "Real-time relativistic black hole simulator rendered directly in the terminal in pure Rust with 24-bit TrueColor and Half-Block mode, integrating null geodesics via RK4, Doppler beaming, and Hawking evaporation.",
-          "image": "/black-hole-project.png",
-          "tech": ["Rust", "Rayon", "RK4 Geodesics", "24-bit TrueColor", "TUI"],
-          "github": "https://github.com/PedroSmaxY/black-hole-ascii-simulation",
+          "title": "ABNT Copilot MCP",
+          "subtitle": "Python MCP Server for ABNT & IBGE Academic Standards",
+          "description": "My strongest solo project: a Model Context Protocol server built with Python and FastMCP for ABNT and IBGE formatting, bibliographic search, citation auditing, and PDF compilation. I built and used it throughout my capstone thesis to structure, audit, and format the final paper.",
+          "terminalPreview": [
+            "$ abnt-mcp --transport stdio",
+            "validate_citations()  -> verified refs (NBR 10520)",
+            "audit_illustrations() -> ABNT / IBGE normative audit",
+            "compile_tcc(typst)    -> out/thesis.pdf"
+          ],
+          "tech": ["Python", "FastMCP", "MCP", "Typst", "LaTeX", "Spec-Driven Dev"],
+          "github": "https://github.com/PedroSmaxY/abnt-mcp",
           "period": "2026"
         },
         {
-          "title": "FinAI",
-          "subtitle": "Full-Stack AI Financial Platform",
-          "description": "Full-stack AI financial and wealth management platform: imports OFX/CSV statements with LGPD anonymization, auto-categorizes spending, tracks goals, portfolio, and tax modules, and streams an AI financial assistant via SSE with BYOK (AES-256-GCM) security. Co-built with Deborah Goulart.",
+          "title": "FinAI Dashboard",
+          "subtitle": "Full-Stack Personal Finance & AI Platform (Capstone)",
+          "description": "Capstone project co-built with Deborah Goulart and approved with a 10.0 grade. A personal financial intelligence platform with OFX and CSV import, BYOK Gemini AI integration, tax modules, OCR, data exports, and a suite of 711 automated tests across 133 files. Deployed live as a demo, currently without active users.",
           "image": "/finai-dashboard.png",
           "terminalPreview": [
             "$ spec-kit --verify finai",
-            "ingest(OFX/CSV) -> LGPD sanitizer -> MongoDB TTL (24h)",
-            "byok(AES-256-GCM) -> Fastify SSE stream -> Next.js 16",
-            "vitest run -> 434 passed (89 test files)"
+            "ingest(OFX/CSV) -> OCR & sanitization -> MongoDB",
+            "byok(Gemini) -> Fastify SSE stream -> Next.js",
+            "vitest run -> automated test suite passing"
           ],
-          "tech": ["Next.js 16", "Fastify / TS", "MongoDB", "SSE / BYOK", "Spec-Kit"],
+          "tech": ["TypeScript", "Next.js", "React", "Fastify", "MongoDB", "Gemini BYOK", "SSE", "Vitest"],
           "github": "https://github.com/Projeto-TCC-Dash",
           "live": "https://finai-project-dashboard.vercel.app/login",
           "period": "2026"
         },
         {
-          "title": "ABNT MCP",
-          "subtitle": "Academic Research Copilot via Model Context Protocol",
-          "description": "MCP server for scientific research and ABNT-compliant academic writing, featuring normative auditing, Crossref/SciELO source lookup, citation validation, and PDF compilation via Typst and LaTeX.",
-          "terminalPreview": [
-            "$ abnt-mcp --transport stdio",
-            "validate_citations()  -> 42 refs verified (NBR 10520)",
-            "audit_illustrations() -> 0 normative violations",
-            "compile_tcc(typst)    -> out/thesis.pdf [48p]"
-          ],
-          "tech": ["Python", "FastMCP", "Typst", "LaTeX", "Spec-Driven Dev"],
-          "github": "https://github.com/PedroSmaxY/abnt-mcp",
-          "period": "2026"
+          "title": "FURIA CS2 FanBot",
+          "subtitle": "Telegram Bot, Fastify API & Next.js Landing Page",
+          "description": "Completed project and coding challenge from April 2025 combining a Python Telegram bot, a Fastify and TypeScript REST API with caching and scraping, and a responsive Next.js landing page orchestrated with Docker.",
+          "image": "/furia-fanbot-v2.png",
+          "tech": ["Python", "Fastify", "TypeScript", "Next.js", "Docker"],
+          "github": "https://github.com/PedroSmaxY/furia-fanbot",
+          "live": "https://furia-fanbot.vercel.app/",
+          "period": "Apr 2025"
         },
         {
           "title": "Solar System ASCII",
-          "subtitle": "3D Keplerian Orbital Simulator in Rust",
-          "description": "3D terminal Solar System simulator built in pure Rust featuring Keplerian orbital mechanics, procedural raymarching, Rayon parallelism, and high-definition Half-Block/ASCII rendering.",
+          "subtitle": "3D Terminal Orbital Simulator in Rust",
+          "description": "Side project in pure Rust rendering a 3D Solar System directly in the terminal with Keplerian orbital mechanics, procedural raymarching, Rayon parallelism, and Half-Block/ASCII rendering.",
           "image": "/solar-system-clean.png",
           "terminalPreview": [
             "$ cargo run --release -- --half-block",
-            "integrator: rk4_kepler | threads: rayon_pool",
+            "integrator: kepler | threads: rayon_pool",
             "bodies: 8 planets + rings | mode: 24bit_ansi",
-            "frame_time: 11.4ms (87 fps) · locked 60hz"
+            "render -> real-time 3d terminal"
           ],
-          "tech": ["Rust", "Orbital Mechanics", "Raymarching", "TrueColor", "TUI"],
+          "tech": ["Rust", "Rayon", "Terminal UI"],
           "github": "https://github.com/PedroSmaxY/solar-system-ascii",
           "period": "2026"
         },
         {
-          "title": "FURIA CS2 FanBot",
-          "subtitle": "Coding Challenge · FURIA Selection Process",
-          "description": "Full-stack fan platform built as a coding challenge for FURIA's selection process, integrating a Python Telegram bot, cached Fastify REST API, and responsive Next.js landing page orchestrated with Docker Compose.",
-          "image": "/furia-fanbot-v2.png",
-          "tech": ["Next.js", "Fastify", "Python", "TypeScript", "Docker"],
-          "github": "https://github.com/PedroSmaxY/furia-fanbot",
-          "live": "https://furia-fanbot.vercel.app/",
-          "period": "2025"
+          "title": "Black Hole ASCII",
+          "subtitle": "4D Kerr-Schild Relativistic Simulator in Rust",
+          "description": "Real-time terminal black hole simulator in pure Rust with 24-bit TrueColor and Half-Block rendering, integrating geodesics via RK4 and Doppler beaming. It is the basis for the interactive canvas at the top of this page.",
+          "image": "/black-hole-project.png",
+          "tech": ["Rust", "Rayon", "Terminal UI"],
+          "github": "https://github.com/PedroSmaxY/black-hole-ascii-simulation",
+          "period": "2026"
         }
       ]
     },
+    "about": {
+      "title": "Building concrete software, no shortcuts.",
+      "paragraphs": [
+        "I'm a junior developer based in Petrópolis, RJ, Brazil (UTC-3), finishing my B.Sc. in Computer Science at Universidade Veiga de Almeida (about three courses left, with expected graduation by mid-2027). I learn best by shipping practical tools in Python and TypeScript, from MCP servers and workflow automation to typed APIs and web interfaces.",
+        "I also spent time as a trainee at the junior enterprise Salto Consultoria from April to August 2025, joining team calls to prospect potential leads. I'm comfortable working in English day to day, from technical documentation to collaborating with distributed teams."
+      ],
+      "educationLabel": "Education",
+      "educationValue": "Computer Science (exp. mid-2027)",
+      "roleLabel": "Availability",
+      "roleValue": "Remote · UTC-3"
+    },
     "skills": {
-      "title": "Architecture & Tooling",
+      "title": "Stack & Tooling",
       "categoryTitles": {
-        "systems": "Systems & Performance",
-        "ai": "AI & Developer Tooling",
+        "ai": "AI & Automation",
+        "frontend": "Product & Frontend",
         "backend": "Backend & Data",
-        "frontend": "Frontend & Product",
-        "devops": "Infrastructure & CI/CD"
+        "devops": "Quality & Delivery",
+        "systems": "Systems & Terminal"
       }
     },
     "education": {
-      "title": "Academic Background",
-      "cycleLabel": "ACADEMIC CYCLE // 95% COMPLETED",
-      "focusLabel": "Focus Areas",
+      "title": "Education",
+      "cycleLabel": "IN PROGRESS // ~3 COURSES LEFT",
+      "focusLabel": "Topics & Practice",
       "focusAreas": [
-        "Full-Stack Engineering & APIs",
-        "AI Tooling & Automation (MCP / SDD)",
-        "Security & Privacy (LGPD / BYOK)",
-        "Software Testing & Quality"
+        "Applied AI & MCP Tooling",
+        "Full-Stack Web Development",
+        "Python Workflow Automation",
+        "Automated Testing & CI"
       ],
       "educationExperience": [
         {
           "degree": "Bachelor's Degree in Computer Science",
-          "institution": "Universidade Veiga de Almeida",
-          "period": "May 2023 – December 2026"
+          "institution": "Universidade Veiga de Almeida (UVA)",
+          "period": "May 2023 – Expected mid-2027"
         }
       ]
     },
     "contact": {
-      "title": "Let's build something resilient.",
-      "subtitle": "Open to software engineering challenges across systems, AI tooling, and full-stack architecture.",
+      "title": "Let's talk?",
+      "subtitle": "Open to remote opportunities in software development, applied AI, and automation (Brazil or international teams · UTC-3).",
       "copyLabel": "Copy email",
       "copiedLabel": "Copied",
       "sendEmailLabel": "Send email",
       "localTimeLabel": "Local Time · Petrópolis, RJ",
-      "availabilityLabel": "Available for select projects & roles"
+      "availabilityLabel": "Available for full-time remote roles"
     },
     "footer": {
       "license": "Licensed under the MIT License"

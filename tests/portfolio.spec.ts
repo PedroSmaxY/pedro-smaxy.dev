@@ -23,40 +23,27 @@ test.describe("Portfolio E2E", () => {
 
     await expect(page).toHaveTitle(/Pedro Novais/i);
     await expect(page.locator("h1")).toBeVisible();
-    await expect(
-      page.locator('a[href="/pedro-novais-cv.pdf"]')
-    ).toBeVisible();
+    await expect(page.locator('#home a[href="#projects"]')).toBeVisible();
+    await expect(page.locator('a[href*="pedro-novais-cv"]')).toHaveCount(0);
 
     expect(errors).toEqual([]);
     expect(badResponses).toEqual([]);
   });
 
-  test("switches locale between PT and EN and updates CV download link", async ({
+  test("switches locale between PT and EN and updates copy", async ({
     page,
   }) => {
     await page.goto("/");
 
     await page.getByRole("button", { name: "EN", exact: true }).click();
     await expect(page).toHaveURL(/\/en$/);
-    await expect(
-      page.locator('a[href="/pedro-novais-cv-en.pdf"]')
-    ).toBeVisible();
+    await expect(page.locator("#projects h2")).toHaveText("Selected Projects");
 
     await page.getByRole("button", { name: "PT", exact: true }).click();
     await expect(page).toHaveURL(/\/$/);
-    await expect(
-      page.locator('a[href="/pedro-novais-cv.pdf"]')
-    ).toBeVisible();
-  });
-
-  test("serves both PT-BR and EN PDF resumes with HTTP 200", async ({
-    request,
-  }) => {
-    for (const file of ["/pedro-novais-cv.pdf", "/pedro-novais-cv-en.pdf"]) {
-      const res = await request.get(file);
-      expect(res.status(), file).toBe(200);
-      expect(res.headers()["content-type"]).toContain("application/pdf");
-    }
+    await expect(page.locator("#projects h2")).toHaveText(
+      "Projetos Selecionados"
+    );
   });
 
   test("supports keyboard navigation and capture toggle in desktop projects showcase", async ({

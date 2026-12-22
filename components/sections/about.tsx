@@ -65,13 +65,13 @@ export function About() {
               type="button"
               data-about-reveal
               aria-pressed={colorActive}
-              aria-label={`${name} — Portrait`}
+              aria-label={`${name} - Portrait`}
               onClick={() => setColorActive((prev) => !prev)}
               className="relative aspect-[4/5] w-full overflow-hidden bg-[#0A0B0D] block cursor-pointer focus-visible:outline-none"
             >
               <Image
                 src={profileImageUrl}
-                alt={`${name} — Portrait`}
+                alt={`${name} - Portrait`}
                 fill
                 priority
                 sizes="(max-width: 640px) 128px, (max-width: 1024px) 176px, 208px"

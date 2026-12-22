@@ -15,9 +15,9 @@ export type Project = {
   image?: string;
   terminalPreview?: string[];
   tech: string[];
-  github: string;
+  github?: string;
   live?: string;
-  period: string;
+  period?: string;
 };
 
 const SCRAMBLE_CHARS = "0123456789ABCDEF/#_";
@@ -232,7 +232,9 @@ function ProjectViewport({
           ) : (
             <span className="text-[#636059] select-none">SPEC_ONLY</span>
           )}
-          <span className="text-[#FF4D00] tabular-nums">{project.period}</span>
+          {project.period ? (
+            <span className="text-[#FF4D00] tabular-nums">{project.period}</span>
+          ) : null}
         </div>
       </div>
 
@@ -488,9 +490,11 @@ export function Projects() {
                     <h3 className="font-serif text-3xl text-[#EDEAE2]">
                       {selected.title}
                     </h3>
-                    <span className="font-mono text-xs text-[#9A968E] tabular-nums">
-                      {selected.period}
-                    </span>
+                    {selected.period ? (
+                      <span className="font-mono text-xs text-[#9A968E] tabular-nums shrink-0">
+                        {selected.period}
+                      </span>
+                    ) : null}
                   </div>
 
                   <p
@@ -519,16 +523,18 @@ export function Projects() {
                   data-proj-actions
                   className="min-h-[42px] flex flex-wrap items-center gap-3 pt-2"
                 >
-                  <a
-                    href={selected.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-4 py-2 border border-[#EDEAE2]/20 hover:border-[#FF4D00] font-mono text-xs text-[#EDEAE2] transition-colors"
-                  >
-                    <GithubLogoIcon className="h-4 w-4" />
-                    {labels.code}
-                    <ArrowUpRight className="h-3.5 w-3.5 text-[#FF4D00]" />
-                  </a>
+                  {selected.github ? (
+                    <a
+                      href={selected.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 px-4 py-2 border border-[#EDEAE2]/20 hover:border-[#FF4D00] font-mono text-xs text-[#EDEAE2] transition-colors"
+                    >
+                      <GithubLogoIcon className="h-4 w-4" />
+                      {labels.code}
+                      <ArrowUpRight className="h-3.5 w-3.5 text-[#FF4D00]" />
+                    </a>
+                  ) : null}
                   {selected.live ? (
                     <a
                       href={selected.live}
@@ -621,17 +627,19 @@ export function Projects() {
                       ))}
                     </div>
                     <div className="flex flex-wrap items-center gap-3">
-                      <a
-                        href={project.github}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        tabIndex={isOpen ? 0 : -1}
-                        className="inline-flex items-center gap-2 px-4 py-2 border border-[#EDEAE2]/20 hover:border-[#FF4D00] font-mono text-xs text-[#EDEAE2] transition-colors"
-                      >
-                        <GithubLogoIcon className="h-4 w-4" />
-                        {labels.code}
-                        <ArrowUpRight className="h-3.5 w-3.5 text-[#FF4D00]" />
-                      </a>
+                      {project.github ? (
+                        <a
+                          href={project.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          tabIndex={isOpen ? 0 : -1}
+                          className="inline-flex items-center gap-2 px-4 py-2 border border-[#EDEAE2]/20 hover:border-[#FF4D00] font-mono text-xs text-[#EDEAE2] transition-colors"
+                        >
+                          <GithubLogoIcon className="h-4 w-4" />
+                          {labels.code}
+                          <ArrowUpRight className="h-3.5 w-3.5 text-[#FF4D00]" />
+                        </a>
+                      ) : null}
                       {project.live ? (
                         <a
                           href={project.live}

@@ -1,8 +1,9 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { ArrowRight, Download, MapPin } from "lucide-react";
-import { useLocale, useTranslations } from "next-intl";
+import { ArrowRight, ArrowUpRight, Mail, MapPin } from "lucide-react";
+import { GithubLogoIcon, LinkedinLogoIcon } from "@phosphor-icons/react";
+import { useTranslations } from "next-intl";
 import { PORTFOLIO_CONFIG } from "@/lib/config";
 import { BlackHoleCanvas } from "@/components/black-hole-canvas";
 import { GravitationalGrid } from "@/components/gravitational-grid";
@@ -10,9 +11,7 @@ import { createMotionScope, gsap, MOTION } from "@/lib/motion";
 
 export function Hero() {
   const t = useTranslations("portfolio.hero");
-  const locale = useLocale();
-  const { cvDownloadUrl, cvDownloadUrlEn } = PORTFOLIO_CONFIG.links;
-  const activeCvUrl = locale === "en" ? cvDownloadUrlEn : cvDownloadUrl;
+  const { githubUrl, linkedinUrl } = PORTFOLIO_CONFIG.links;
   const rootRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
@@ -127,23 +126,46 @@ export function Hero() {
 
         <div
           data-hero-cta
-          className="relative z-10 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 pt-2"
+          className="relative z-10 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-2"
         >
           <a
-            href={activeCvUrl}
-            download
-            className="w-full sm:w-auto justify-center inline-flex items-center gap-2 px-6 py-3 bg-[#FF4D00] hover:bg-[#ff621f] text-[#0A0B0D] font-mono text-xs font-bold tracking-wider uppercase transition-colors"
-          >
-            <Download className="h-3.5 w-3.5" />
-            {t("downloadLabel")}
-          </a>
-          <a
             href="#projects"
-            className="w-full sm:w-auto justify-center inline-flex items-center gap-2 px-6 py-3 border border-[#EDEAE2]/20 hover:border-[#EDEAE2] text-[#EDEAE2] font-mono text-xs tracking-wider uppercase transition-colors group"
+            className="w-full sm:w-auto justify-center inline-flex items-center gap-2 px-6 py-3 bg-[#FF4D00] hover:bg-[#ff621f] text-[#0A0B0D] font-mono text-xs font-bold tracking-wider uppercase transition-colors group"
           >
             {t("projectsLabel")}
             <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
           </a>
+          <a
+            href="#contact"
+            className="w-full sm:w-auto justify-center inline-flex items-center gap-2 px-5 py-3 border border-[#EDEAE2]/20 hover:border-[#EDEAE2] text-[#EDEAE2] font-mono text-xs tracking-wider uppercase transition-colors"
+          >
+            <Mail className="h-3.5 w-3.5 text-[#FF4D00]" />
+            {t("contactLabel")}
+          </a>
+          <div className="flex items-center gap-2">
+            <a
+              href={githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              className="flex-1 sm:flex-none justify-center inline-flex items-center gap-1.5 px-3.5 py-3 border border-[#EDEAE2]/15 hover:border-[#FF4D00] text-[#9A968E] hover:text-[#EDEAE2] font-mono text-xs uppercase transition-colors"
+            >
+              <GithubLogoIcon className="h-4 w-4" />
+              <span>GitHub</span>
+              <ArrowUpRight className="h-3 w-3 text-[#FF4D00]" />
+            </a>
+            <a
+              href={linkedinUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              className="flex-1 sm:flex-none justify-center inline-flex items-center gap-1.5 px-3.5 py-3 border border-[#EDEAE2]/15 hover:border-[#FF4D00] text-[#9A968E] hover:text-[#EDEAE2] font-mono text-xs uppercase transition-colors"
+            >
+              <LinkedinLogoIcon className="h-4 w-4" />
+              <span>LinkedIn</span>
+              <ArrowUpRight className="h-3 w-3 text-[#FF4D00]" />
+            </a>
+          </div>
         </div>
       </div>
 

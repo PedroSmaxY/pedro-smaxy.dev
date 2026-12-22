@@ -1,230 +1,173 @@
 {
   "portfolio": {
     "metadata": {
-      "title": "Pedro Novais | Engenheiro de Software",
-      "description": "Engenheiro de Software em Petrópolis, RJ construindo ferramentas de IA e servidores MCP, sistemas em Rust, APIs tipadas e produtos web full-stack.",
+      "title": "Pedro Novais | Desenvolvedor Júnior",
+      "description": "Portfólio de Pedro Novais, estudante finalista de Ciência da Computação no Brasil construindo ferramentas MCP, automações e aplicações web full-stack com Python e TypeScript.",
       "keywords": [
         "Pedro Novais",
         "Pedro SmaxY",
-        "Software Engineer",
-        "Rust",
+        "Junior Developer",
+        "Desenvolvedor Júnior",
+        "Python",
         "Model Context Protocol",
         "MCP",
-        "Spec-Driven Development",
-        "Fastify",
-        "Ruby on Rails",
-        "Next.js",
+        "FastMCP",
+        "Gemini",
         "TypeScript",
-        "Petrópolis",
-        "Rio de Janeiro"
+        "Next.js",
+        "React",
+        "Fastify",
+        "MongoDB",
+        "Rust",
+        "Petrópolis"
       ],
       "openGraph": {
-        "title": "Pedro Novais | Engenheiro de Software",
-        "description": "Ferramentas de IA (MCP/SDD), simuladores em Rust, arquitetura backend tipada e produtos web full-stack.",
+        "title": "Pedro Novais | IA Aplicada, MCP & Full-Stack",
+        "description": "Projetos em Python, Model Context Protocol (MCP), automação e web full-stack com TypeScript, Next.js e Fastify.",
         "siteName": "Pedro Novais"
       }
     },
     "header": {
       "navItems": {
-        "about": "Sobre",
-        "experiences": "Experiência",
         "projects": "Projetos",
+        "about": "Sobre",
         "skills": "Stack",
         "contact": "Contato"
       }
     },
     "hero": {
-      "role": "Engenheiro de Software",
-      "location": "Petrópolis, RJ · Brasil",
-      "headlinePrefix": "Sistemas, AI tooling &",
-      "headlineEmphasis": "arquitetura.",
-      "description": "Construindo ferramentas de IA e servidores MCP, sistemas de alta performance em Rust, APIs tipadas e produtos web full-stack.",
-      "downloadLabel": "Baixar Currículo",
-      "projectsLabel": "Explorar Projetos",
+      "role": "Desenvolvedor Júnior · IA Aplicada, MCP & Full-Stack",
+      "location": "Petrópolis, RJ · Brasil (UTC-3)",
+      "headlinePrefix": "IA aplicada, MCP &",
+      "headlineEmphasis": "produtos web.",
+      "description": "Sou estudante finalista de Ciência da Computação no Brasil construindo ferramentas para desenvolvedores, automações e aplicações full-stack com Python, TypeScript e Rust.",
+      "projectsLabel": "Ver Projetos",
+      "contactLabel": "Entrar em Contato",
       "instrumentTitle": "SIM // KERR_SCHILD_4D.RS",
       "instrumentHint": "Mova o cursor para inclinar a lente gravitacional",
       "instrumentHintTouch": "Arraste para inclinar a lente gravitacional"
     },
-    "about": {
-      "title": "Do baixo nível ao produto final.",
-      "paragraphs": [
-        "Sou Engenheiro de Software focado em AI tooling, sistemas em Rust, arquitetura backend e produtos full-stack. Construo software prático com bases sólidas em APIs tipadas, ferramentas de desenvolvedor (MCP e Spec-Driven Development), automação e sistemas orientados a performance.",
-        "Atualmente na MLP Rent, atuo com engenharia de software, automação e integração de agentes de IA; anteriormente na ABEPE, trabalhei no desenvolvimento de aplicações web em Ruby on Rails e automações assistidas por IA."
-      ],
-      "educationLabel": "Formação",
-      "educationValue": "Ciência da Computação",
-      "roleLabel": "Atuação Atual",
-      "roleValue": "MLP Rent"
-    },
-    "experiences": {
-      "title": "Trajetória",
-      "items": [
-        {
-          "company": "MLP Rent",
-          "position": "Engenheiro de Software (IA & Automação)",
-          "period": "Maio 2026 - Presente",
-          "location": "Rio de Janeiro, Brasil",
-          "description": [
-            "Implementação de fluxo Spec-Driven Development (SDD) com especificações técnicas para execução assistida por agentes",
-            "Desenvolvimento e integração de sistemas e ferramentas utilizando Model Context Protocol (MCP) e LLMs (Claude, OpenAI)",
-            "Automação de processos operacionais e fluxos internos, reduzindo erros manuais e gargalos de entrega",
-            "Contribuição em decisões de arquitetura e padronização no uso de agentes de IA"
-          ]
-        },
-        {
-          "company": "Associação Beneficente Pro Esporte - ABEPE",
-          "position": "Desenvolvedor de Software",
-          "period": "Outubro 2025 - Agosto 2026",
-          "location": "Rio de Janeiro, Brasil",
-          "description": [
-            "Desenvolvimento e manutenção de aplicações web com Ruby on Rails seguindo o padrão MVC",
-            "Integração de APIs RESTful, modelagem de banco de dados (PostgreSQL / MySQL) e resolução de bugs",
-            "Pesquisa e introdução de automações assistidas por IA e protótipos de agentes para rotinas internas"
-          ]
-        },
-        {
-          "company": "Salto Consultoria",
-          "position": "Analista de Gestão de Projetos e Comercial",
-          "period": "Junho 2025 - Agosto 2025",
-          "location": "Rio de Janeiro, Brasil",
-          "description": [
-            "Participação em projetos estratégicos com visão integrada das operações",
-            "Estruturação de fluxos para captação e acompanhamento de clientes",
-            "Iniciativas de cultura organizacional, valores e campanhas de marketing"
-          ]
-        },
-        {
-          "company": "Salto Consultoria",
-          "position": "Trainee",
-          "period": "Abril 2025 - Junho 2025",
-          "location": "Rio de Janeiro, Brasil",
-          "description": [
-            "Desenvolvimento de habilidades em gestão de projetos, consultoria e operações",
-            "Apoio em processos de engajamento interno e estruturação comercial"
-          ]
-        },
-        {
-          "company": "Seguros Fleet",
-          "position": "Desenvolvedor de Automação",
-          "period": "Agosto 2024 - Novembro 2024",
-          "location": "Rio de Janeiro, Brasil",
-          "description": [
-            "Desenvolvimento de solução de automação em Python com Pandas, openpyxl e Selenium",
-            "Redução de 40% no tempo gasto em tarefas repetitivas e maior precisão nos dados processados"
-          ]
-        }
-      ]
-    },
     "projects": {
-      "title": "Sistemas & Projetos Selecionados",
+      "title": "Projetos Selecionados",
       "hint": "Clique para inspecionar",
       "labels": {
         "code": "Repositório",
-        "demo": "Acessar Live"
+        "demo": "Acessar Demo"
       },
       "items": [
         {
-          "title": "Black Hole ASCII",
-          "subtitle": "Raymarching Geodésico 4D Kerr-Schild em Rust",
-          "description": "Simulador relativístico em tempo real renderizado diretamente no terminal em Rust puro com TrueColor 24-bit e modo Half-Block, integrando geodésicas nulas via RK4, Doppler beaming e evaporação de Hawking.",
-          "image": "/black-hole-project.png",
-          "tech": ["Rust", "Rayon", "RK4 Geodesics", "24-bit TrueColor", "TUI"],
-          "github": "https://github.com/PedroSmaxY/black-hole-ascii-simulation",
+          "title": "ABNT Copilot MCP",
+          "subtitle": "Servidor MCP em Python para Normas ABNT & IBGE",
+          "description": "Meu projeto individual mais forte: um servidor Model Context Protocol em Python e FastMCP para padronização ABNT e IBGE, pesquisa bibliográfica, auditoria de citações e compilação de PDFs. Construí e usei o projeto na prática durante o meu TCC para estruturar, revisar e formatar o trabalho.",
+          "terminalPreview": [
+            "$ abnt-mcp --transport stdio",
+            "validate_citations()  -> refs verificadas (NBR 10520)",
+            "audit_illustrations() -> auditoria ABNT / IBGE",
+            "compile_tcc(typst)    -> out/monografia.pdf"
+          ],
+          "tech": ["Python", "FastMCP", "MCP", "Typst", "LaTeX", "Spec-Driven Dev"],
+          "github": "https://github.com/PedroSmaxY/abnt-mcp",
           "period": "2026"
         },
         {
-          "title": "FinAI",
-          "subtitle": "Plataforma Financeira Full-Stack & IA",
-          "description": "Plataforma full-stack de inteligência financeira e patrimonial com IA: importa extratos OFX/CSV com anonimização LGPD, categoriza gastos, acompanha metas, carteira e IRPF/PJ, e traz assistente financeiro com IA em streaming SSE com chave BYOK (AES-256-GCM). Desenvolvido em dupla com Deborah Goulart.",
+          "title": "FinAI Dashboard",
+          "subtitle": "Plataforma Financeira Full-Stack & IA (TCC)",
+          "description": "Projeto de TCC co-construído com Deborah Goulart e aprovado com conceito 10,0. É uma plataforma de inteligência financeira pessoal com importação de extratos OFX e CSV, IA integrada ao Gemini em modelo BYOK, módulos fiscais, OCR, exportações e uma suíte com 711 testes automatizados em 133 arquivos. A aplicação está no ar para demonstração, sem usuários ativos no momento.",
           "image": "/finai-dashboard.png",
           "terminalPreview": [
             "$ spec-kit --verify finai",
-            "ingest(OFX/CSV) -> LGPD sanitizer -> MongoDB TTL (24h)",
-            "byok(AES-256-GCM) -> Fastify SSE stream -> Next.js 16",
-            "vitest run -> 434 passed (89 test files)"
+            "ingest(OFX/CSV) -> OCR & sanitização -> MongoDB",
+            "byok(Gemini) -> Fastify SSE stream -> Next.js",
+            "vitest run -> suíte automatizada verde"
           ],
-          "tech": ["Next.js 16", "Fastify / TS", "MongoDB", "SSE / BYOK", "Spec-Kit"],
+          "tech": ["TypeScript", "Next.js", "React", "Fastify", "MongoDB", "Gemini BYOK", "SSE", "Vitest"],
           "github": "https://github.com/Projeto-TCC-Dash",
           "live": "https://finai-project-dashboard.vercel.app/login",
           "period": "2026"
         },
         {
-          "title": "ABNT MCP",
-          "subtitle": "Copiloto Acadêmico via Model Context Protocol",
-          "description": "Servidor MCP para pesquisa científica e produção acadêmica no padrão ABNT, com auditoria normativa, busca bibliográfica (Crossref/SciELO), validação de citações e compilação PDF via Typst e LaTeX.",
-          "terminalPreview": [
-            "$ abnt-mcp --transport stdio",
-            "validate_citations()  -> 42 refs verified (NBR 10520)",
-            "audit_illustrations() -> 0 normative violations",
-            "compile_tcc(typst)    -> out/monografia.pdf [48p]"
-          ],
-          "tech": ["Python", "FastMCP", "Typst", "LaTeX", "Spec-Driven Dev"],
-          "github": "https://github.com/PedroSmaxY/abnt-mcp",
-          "period": "2026"
+          "title": "FURIA CS2 FanBot",
+          "subtitle": "Bot de Telegram, API Fastify & Landing Next.js",
+          "description": "Projeto e desafio concluído em abril de 2025 que integra um bot de Telegram em Python, uma API REST em Fastify e TypeScript com cache e scraping de dados, e uma landing page responsiva em Next.js orquestrada com Docker.",
+          "image": "/furia-fanbot-v2.png",
+          "tech": ["Python", "Fastify", "TypeScript", "Next.js", "Docker"],
+          "github": "https://github.com/PedroSmaxY/furia-fanbot",
+          "live": "https://furia-fanbot.vercel.app/",
+          "period": "Abr 2025"
         },
         {
           "title": "Solar System ASCII",
-          "subtitle": "Simulador Orbital 3D Kepleriano em Rust",
-          "description": "Simulador do Sistema Solar em 3D no terminal com mecânica orbital de Kepler, raymarching procedural, paralelismo via Rayon e renderização em alta definição Half-Block/ASCII.",
+          "subtitle": "Simulador Orbital 3D em Rust no Terminal",
+          "description": "Projeto paralelo em Rust puro que renderiza o Sistema Solar em 3D diretamente no terminal com mecânica orbital de Kepler, raymarching procedural, paralelismo via Rayon e modo Half-Block/ASCII.",
           "image": "/solar-system-clean.png",
           "terminalPreview": [
             "$ cargo run --release -- --half-block",
-            "integrator: rk4_kepler | threads: rayon_pool",
+            "integrator: kepler | threads: rayon_pool",
             "bodies: 8 planets + rings | mode: 24bit_ansi",
-            "frame_time: 11.4ms (87 fps) · locked 60hz"
+            "render -> terminal 3d real-time"
           ],
-          "tech": ["Rust", "Orbital Mechanics", "Raymarching", "TrueColor", "TUI"],
+          "tech": ["Rust", "Rayon", "Terminal UI"],
           "github": "https://github.com/PedroSmaxY/solar-system-ascii",
           "period": "2026"
         },
         {
-          "title": "FURIA CS2 FanBot",
-          "subtitle": "Desafio Técnico · Processo Seletivo FURIA",
-          "description": "Solução full-stack desenvolvida como desafio de código para o processo seletivo da FURIA, integrando Bot de Telegram em Python, API REST em Fastify com cache e landing page responsiva em Next.js orquestrada via Docker Compose.",
-          "image": "/furia-fanbot-v2.png",
-          "tech": ["Next.js", "Fastify", "Python", "TypeScript", "Docker"],
-          "github": "https://github.com/PedroSmaxY/furia-fanbot",
-          "live": "https://furia-fanbot.vercel.app/",
-          "period": "2025"
+          "title": "Black Hole ASCII",
+          "subtitle": "Simulador Relativístico 4D Kerr-Schild em Rust",
+          "description": "Simulador em tempo real de buraco negro renderizado no terminal em Rust puro com TrueColor 24-bit e modo Half-Block, integrando geodésicas via RK4 e Doppler beaming. É a base do canvas interativo no topo desta página.",
+          "image": "/black-hole-project.png",
+          "tech": ["Rust", "Rayon", "Terminal UI"],
+          "github": "https://github.com/PedroSmaxY/black-hole-ascii-simulation",
+          "period": "2026"
         }
       ]
     },
+    "about": {
+      "title": "Construindo software concreto, sem atalhos.",
+      "paragraphs": [
+        "Sou desenvolvedor júnior em Petrópolis, RJ (UTC-3), concluindo o bacharelado em Ciência da Computação na Universidade Veiga de Almeida (faltam cerca de três matérias, com previsão de formatura até meados de 2027). Gosto de aprender construindo ferramentas reais em Python e TypeScript, desde servidores MCP e automações até interfaces web e APIs tipadas.",
+        "Também participei da empresa júnior Salto Consultoria como trainee entre abril e agosto de 2025, acompanhando calls com a equipe para buscar possíveis leads. Trabalho bem em inglês no dia a dia, de documentação técnica a conversas com times distribuídos."
+      ],
+      "educationLabel": "Formação",
+      "educationValue": "Ciência da Computação (prev. 2027)",
+      "roleLabel": "Disponibilidade",
+      "roleValue": "Remoto · UTC-3"
+    },
     "skills": {
-      "title": "Arquitetura & Ferramentas",
+      "title": "Stack & Ferramentas",
       "categoryTitles": {
-        "systems": "Sistemas & Performance",
-        "ai": "AI & Developer Tooling",
+        "ai": "IA & Automação",
+        "frontend": "Produto & Frontend",
         "backend": "Backend & Dados",
-        "frontend": "Frontend & Produto",
-        "devops": "Infraestrutura & CI/CD"
+        "devops": "Qualidade & Entrega",
+        "systems": "Sistemas & Terminal"
       }
     },
     "education": {
       "title": "Formação Acadêmica",
-      "cycleLabel": "CICLO ACADÊMICO // 95% CONCLUÍDO",
-      "focusLabel": "Áreas de Foco",
+      "cycleLabel": "EM ANDAMENTO // FALTAM ~3 MATÉRIAS",
+      "focusLabel": "Tópicos & Prática",
       "focusAreas": [
-        "Engenharia Full-Stack & APIs",
-        "AI Tooling & Automação (MCP / SDD)",
-        "Segurança & Privacidade (LGPD / BYOK)",
-        "Testes & Qualidade de Software"
+        "IA Aplicada & Ferramentas MCP",
+        "Desenvolvimento Web Full-Stack",
+        "Automação de Fluxos em Python",
+        "Testes Automatizados & CI"
       ],
       "educationExperience": [
         {
           "degree": "Bacharelado em Ciência da Computação",
-          "institution": "Universidade Veiga de Almeida",
-          "period": "Maio 2023 – Dezembro 2026"
+          "institution": "Universidade Veiga de Almeida (UVA)",
+          "period": "Maio 2023 – Previsão meados de 2027"
         }
       ]
     },
     "contact": {
-      "title": "Vamos construir algo sólido?",
-      "subtitle": "Aberto a desafios em engenharia de software, sistemas, AI tooling e arquitetura full-stack.",
+      "title": "Vamos conversar?",
+      "subtitle": "Aberto a oportunidades remotas em desenvolvimento de software, IA aplicada e automação (Brasil ou times internacionais · UTC-3).",
       "copyLabel": "Copiar e-mail",
       "copiedLabel": "Copiado",
       "sendEmailLabel": "Enviar e-mail",
       "localTimeLabel": "Hora Local · Petrópolis, RJ",
-      "availabilityLabel": "Disponível para projetos e posições"
+      "availabilityLabel": "Disponível para trabalho remoto integral"
     },
     "footer": {
       "license": "Licenciado sob a Licença MIT"

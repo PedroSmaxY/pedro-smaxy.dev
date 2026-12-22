@@ -4,7 +4,7 @@ export type ProjectPreviewData = {
   title: string;
   image?: string;
   terminalPreview?: string[];
-  period: string;
+  period?: string;
 };
 
 type SchematicProps = {
@@ -408,8 +408,8 @@ function FinAISchematic({ lines }: { lines?: string[] }) {
           aria-hidden="true"
         >
           <SvgHudHeader
-            left="FINAI // FINANCIAL INTELLIGENCE & WEALTH · SDD"
-            right="BYOK AES-256-GCM · LGPD ZERO-PII · 434 TESTS"
+            left="FINAI // FINANCIAL INTELLIGENCE · SDD"
+            right="BYOK GEMINI · AES-256-GCM · LGPD"
           />
 
           {/* Column 1: Statement Ingestion & LGPD Privacy */}
@@ -612,7 +612,7 @@ function FinAISchematic({ lines }: { lines?: string[] }) {
             textAnchor="middle"
             className="fill-[#9A968E] font-mono text-[7px]"
           >
-            Cache 24h · -95% Tokens (&lt;15ms)
+            Cache 24h · MongoDB TTL
           </text>
 
           {/* Column 3: Product Modules */}
@@ -666,9 +666,9 @@ function FinAISchematic({ lines }: { lines?: string[] }) {
 
           <SvgBottomMetrics
             items={[
-              "INGEST: OFX/CSV (LGPD CLEAN)",
-              "AI: GEMINI SSE + CACHE 24H",
-              "QUALITY: 434 VITEST · 17 SPECS",
+              "INGEST: OFX/CSV + OCR",
+              "AI: GEMINI BYOK · SSE",
+              "QUALITY: VITEST SUITE · SPEC-KIT",
             ]}
           />
         </svg>
@@ -716,7 +716,7 @@ function AbntMcpSchematic({ lines }: { lines?: string[] }) {
             textAnchor="middle"
             className="fill-[#EDEAE2] font-mono text-[8.2px]"
           >
-            CLAUDE / IDE CLIENT
+            AI / IDE CLIENT
           </text>
           <text
             x="78"

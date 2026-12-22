@@ -224,12 +224,13 @@ export function Contact() {
             className="w-full h-20"
             aria-hidden="true"
           >
-            <line x1="14" y1="36" x2="98" y2="36" stroke="#EDEAE2" strokeOpacity="0.16" strokeDasharray="2 3" />
-            <line x1="56" y1="2" x2="56" y2="70" stroke="#EDEAE2" strokeOpacity="0.16" strokeDasharray="2 3" />
+            <line x1="22.5" y1="36" x2="89.5" y2="36" stroke="#EDEAE2" strokeOpacity="0.16" strokeDasharray="2 3" />
+            <line x1="56" y1="2.5" x2="56" y2="69.5" stroke="#EDEAE2" strokeOpacity="0.16" strokeDasharray="2 3" />
             <circle
               cx="56"
               cy="36"
-              r="24"
+              r="20"
+              pathLength={140}
               fill="none"
               stroke="#EDEAE2"
               strokeOpacity="0.18"
@@ -238,9 +239,9 @@ export function Contact() {
               style={{ transformOrigin: "56px 36px" }}
               className="animate-[orbitSlow_36s_linear_infinite] motion-reduce:animate-none"
             />
-            <circle cx="56" cy="36" r="34" fill="none" stroke="#EDEAE2" strokeOpacity="0.09" strokeWidth="1" />
+            <circle cx="56" cy="36" r="28" fill="none" stroke="#EDEAE2" strokeOpacity="0.09" strokeWidth="1" />
             <g data-geo-core>
-              <circle cx="56" cy="36" r="12" fill="none" stroke="#FF4D00" strokeOpacity="0.6" strokeWidth="1" />
+              <circle cx="56" cy="36" r="10" fill="none" stroke="#FF4D00" strokeOpacity="0.6" strokeWidth="1" />
               <circle cx="56" cy="36" r="2.5" fill="#FF4D00" />
             </g>
             <text x="124" y="25" className="fill-[#EDEAE2] font-mono text-[9px]">
