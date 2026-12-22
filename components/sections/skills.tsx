@@ -16,23 +16,23 @@ const SKILL_ICONS: Record<string, React.ComponentType<{ className?: string }>> =
 
 const CATEGORY_META: Record<string, { code: string; appliedIn: string }> = {
   systems: {
-    code: "01 // SYS_CORE",
-    appliedIn: "BLACK HOLE · SOLAR SYSTEM",
+    code: "05 // RUST",
+    appliedIn: "SOLAR SYSTEM · TERMINAL PROJECTS",
   },
   ai: {
-    code: "02 // AI_MCP",
-    appliedIn: "ABNT MCP · SDD · AGENTS",
+    code: "01 // AI_MCP",
+    appliedIn: "ABNT MCP · FINAI",
   },
   backend: {
-    code: "03 // BACKEND",
-    appliedIn: "FINAI · FURIA API · RAILS",
+    code: "02 // BACKEND",
+    appliedIn: "FINAI · FURIA API",
   },
   frontend: {
-    code: "04 // PRODUCT",
+    code: "03 // FRONTEND",
     appliedIn: "FINAI · FURIA WEB",
   },
   devops: {
-    code: "05 // INFRA",
+    code: "04 // DELIVERY",
     appliedIn: "DOCKER · CI/CD · VERCEL",
   },
 };

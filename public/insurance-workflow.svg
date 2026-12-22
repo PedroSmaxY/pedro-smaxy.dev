@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810">
+  <rect width="1440" height="810" fill="#f8fafc"/>
+  <text x="90" y="120" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#0f172a">Spreadsheet in. Web form filled.</text>
+  <rect x="90" y="190" width="600" height="530" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+  <g stroke="#e2e8f0" stroke-width="2">
+    <path d="M90 296H690M90 402H690M90 508H690M90 614H690"/>
+    <path d="M290 190V720M490 190V720"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="30" fill="#0f172a" font-weight="700">
+    <text x="115" y="255">Name</text><text x="315" y="255">Policy</text><text x="515" y="255">Plate</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="30" fill="#475569">
+    <text x="115" y="360">Client A</text><text x="315" y="360">10482</text><text x="515" y="360">ABC1D23</text>
+    <text x="115" y="466">Client B</text><text x="315" y="466">10483</text><text x="515" y="466">XYZ9K87</text>
+    <text x="115" y="572">Client C</text><text x="315" y="572">10484</text><text x="515" y="572">QWE4R56</text>
+    <text x="115" y="678">Client D</text><text x="315" y="678">10485</text><text x="515" y="678">MNB7V21</text>
+  </g>
+  <path d="M730 455H860" stroke="#16a34a" stroke-width="14"/>
+  <path d="M860 425V485L910 455Z" fill="#16a34a"/>
+  <rect x="950" y="190" width="400" height="530" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+  <g font-family="Arial, sans-serif" font-size="28" fill="#475569" font-weight="700">
+    <text x="1000" y="255">Name</text><text x="1000" y="400">Policy</text><text x="1000" y="545">Plate</text>
+  </g>
+  <g fill="#f8fafc" stroke="#94a3b8" stroke-width="2">
+    <rect x="1000" y="275" width="300" height="60" rx="10"/>
+    <rect x="1000" y="420" width="300" height="60" rx="10"/>
+    <rect x="1000" y="565" width="300" height="60" rx="10"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="30" fill="#0f172a">
+    <text x="1025" y="315">Client A</text><text x="1025" y="460">10482</text><text x="1025" y="605">ABC1D23</text>
+  </g>
+</svg>

@@ -7,8 +7,6 @@ export const PORTFOLIO_CONFIG = {
   },
 
   links: {
-    cvDownloadUrl: "/pedro-novais-cv.pdf",
-    cvDownloadUrlEn: "/pedro-novais-cv-en.pdf",
     profileImageUrl: "/pedro-portrait.jpg",
     linkedinUrl: "https://www.linkedin.com/in/pedrohenriquenv/",
     githubUrl: "https://github.com/PedroSmaxY",
@@ -16,45 +14,40 @@ export const PORTFOLIO_CONFIG = {
 
   technologies: {
     mainBadges: [
-      "Rust",
       "Python",
-      "MCP",
       "TypeScript",
-      "Next.js",
+      "MCP",
       "React",
-      "Fastify",
-      "Ruby on Rails",
-      "PostgreSQL",
-      "MongoDB",
+      "Next.js",
       "Node.js",
+      "Fastify",
+      "MongoDB",
       "Docker",
+      "Rust",
     ],
   },
 
   skillCategories: {
-    systems: ["Rust", "Rayon", "Terminal UI", "Linux", "Concurrency"],
     ai: [
       "MCP / FastMCP",
-      "Spec-Driven Dev (SDD)",
-      "AI Agents & Skills",
-      "LLM Orchestration",
-      "Claude / OpenAI APIs",
+      "Gemini integration",
+      "Spec-Driven Development",
+      "Automation",
     ],
     backend: [
-      "Node.js / Fastify",
-      "Ruby on Rails",
       "Python",
+      "Node.js / Fastify",
       "REST APIs & SSE",
-      "PostgreSQL / MongoDB",
+      "MongoDB / Mongoose",
     ],
     frontend: [
       "TypeScript",
-      "Next.js",
       "React",
-      "TailwindCSS",
-      "GSAP",
+      "Next.js",
+      "Tailwind CSS",
     ],
-    devops: ["Docker", "Git & GitHub", "GitHub Actions", "CI/CD", "Vercel"],
+    devops: ["Docker", "Git & GitHub", "GitHub Actions", "Vercel"],
+    systems: ["Rust", "Rayon", "Terminal UI"],
   },
 } as const;
 
