@@ -35,7 +35,6 @@ export const PORTFOLIO_CONFIG = {
       "Python",
       "MCP / FastMCP",
       "Gemini API",
-      "Web Automation",
       "Spec-Driven Dev (SDD)",
     ],
     frontend: ["TypeScript", "React", "Next.js", "Tailwind CSS"],

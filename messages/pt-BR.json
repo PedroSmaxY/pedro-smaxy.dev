@@ -58,7 +58,7 @@
         {
           "title": "ABNT Copilot MCP",
           "subtitle": "Servidor MCP em Python para Normas ABNT & IBGE",
-          "description": "Meu projeto individual mais forte: um servidor Model Context Protocol em Python e FastMCP para padronização ABNT e IBGE, pesquisa bibliográfica, auditoria de citações e compilação de PDFs. Construí e usei o projeto na prática durante o meu TCC para estruturar, revisar e formatar o trabalho.",
+          "description": "Servidor Model Context Protocol em Python e FastMCP para padronização ABNT e IBGE, pesquisa bibliográfica, auditoria de citações e compilação de PDFs. Construí e usei o projeto na prática durante o meu TCC para estruturar, revisar e formatar o trabalho.",
           "terminalPreview": [
             "$ abnt-mcp --transport stdio",
             "validate_citations()  -> refs verificadas (NBR 10520)",
@@ -71,8 +71,8 @@
         },
         {
           "title": "FinAI Dashboard",
-          "subtitle": "Plataforma Financeira Full-Stack & IA (TCC)",
-          "description": "Projeto de TCC co-construído com Deborah Goulart e aprovado com conceito 10,0. É uma plataforma de inteligência financeira pessoal com importação de extratos OFX e CSV, IA integrada ao Gemini em modelo BYOK, módulos fiscais, OCR, exportações e uma suíte com 711 testes automatizados em 133 arquivos. A aplicação está no ar para demonstração, sem usuários ativos no momento.",
+          "subtitle": "Plataforma Financeira Full-Stack & IA",
+          "description": "Projeto de TCC co-construído com Deborah Goulart e aprovado com conceito 10,0. É uma plataforma de inteligência financeira pessoal com importação de extratos OFX e CSV, IA integrada ao Gemini em modelo BYOK, módulos fiscais, OCR, exportações e uma suíte com 711 testes automatizados em 133 arquivos. A aplicação está no ar como demonstração interativa.",
           "image": "/finai-dashboard.png",
           "terminalPreview": [
             "$ spec-kit --verify finai",
@@ -122,10 +122,10 @@
       ]
     },
     "about": {
-      "title": "Construindo software concreto, sem atalhos.",
+      "title": "Sobre mim.",
       "paragraphs": [
-        "Sou desenvolvedor júnior em Petrópolis, RJ (UTC-3), concluindo o bacharelado em Ciência da Computação na Universidade Veiga de Almeida (faltam cerca de três matérias, com previsão de formatura até meados de 2027). Gosto de aprender construindo ferramentas reais em Python e TypeScript, desde servidores MCP e automações até interfaces web e APIs tipadas.",
-        "Também participei da empresa júnior Salto Consultoria como trainee entre abril e agosto de 2025, acompanhando calls com a equipe para buscar possíveis leads. Trabalho bem em inglês no dia a dia, de documentação técnica a conversas com times distribuídos."
+        "Gosto de aprender construindo ferramentas reais em Python, TypeScript e Rust, desde servidores MCP e aplicações web full-stack até simuladores no terminal. Prefiro código direto, bem testado e fácil de manter.",
+        "Cursei Ciência da Computação na Universidade Veiga de Almeida (em fase final) e participei da empresa júnior Salto Consultoria como trainee entre abril e agosto de 2025, acompanhando calls com a equipe para prospecção de leads. Trabalho bem em inglês no dia a dia, de documentação técnica a conversas com times distribuídos."
       ],
       "educationLabel": "Formação",
       "educationValue": "Ciência da Computação (prev. 2027)",
@@ -144,7 +144,7 @@
     },
     "education": {
       "title": "Formação Acadêmica",
-      "cycleLabel": "EM ANDAMENTO // FALTAM ~3 MATÉRIAS",
+      "cycleLabel": "EM ANDAMENTO // PREVISÃO 2027",
       "focusLabel": "Tópicos & Prática",
       "focusAreas": [
         "IA Aplicada & Ferramentas MCP",

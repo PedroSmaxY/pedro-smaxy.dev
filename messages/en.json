@@ -58,7 +58,7 @@
         {
           "title": "ABNT Copilot MCP",
           "subtitle": "Python MCP Server for ABNT & IBGE Academic Standards",
-          "description": "My strongest solo project: a Model Context Protocol server built with Python and FastMCP for ABNT and IBGE formatting, bibliographic search, citation auditing, and PDF compilation. I built and used it throughout my capstone thesis to structure, audit, and format the final paper.",
+          "description": "Model Context Protocol server built with Python and FastMCP for ABNT and IBGE formatting, bibliographic search, citation auditing, and PDF compilation. I built and used it throughout my capstone thesis to structure, audit, and format the final paper.",
           "terminalPreview": [
             "$ abnt-mcp --transport stdio",
             "validate_citations()  -> verified refs (NBR 10520)",
@@ -71,8 +71,8 @@
         },
         {
           "title": "FinAI Dashboard",
-          "subtitle": "Full-Stack Personal Finance & AI Platform (Capstone)",
-          "description": "Capstone project co-built with Deborah Goulart and approved with a 10.0 grade. A personal financial intelligence platform with OFX and CSV import, BYOK Gemini AI integration, tax modules, OCR, data exports, and a suite of 711 automated tests across 133 files. Deployed live as a demo, currently without active users.",
+          "subtitle": "Full-Stack Personal Finance & AI Platform",
+          "description": "Capstone project co-built with Deborah Goulart and approved with a 10.0 grade. A personal financial intelligence platform with OFX and CSV import, BYOK Gemini AI integration, tax modules, OCR, data exports, and a suite of 711 automated tests across 133 files. Deployed live as an interactive demo.",
           "image": "/finai-dashboard.png",
           "terminalPreview": [
             "$ spec-kit --verify finai",
@@ -122,10 +122,10 @@
       ]
     },
     "about": {
-      "title": "Building concrete software, no shortcuts.",
+      "title": "About me.",
       "paragraphs": [
-        "I'm a junior developer based in Petrópolis, RJ, Brazil (UTC-3), finishing my B.Sc. in Computer Science at Universidade Veiga de Almeida (about three courses left, with expected graduation by mid-2027). I learn best by shipping practical tools in Python and TypeScript, from MCP servers and workflow automation to typed APIs and web interfaces.",
-        "I also spent time as a trainee at the junior enterprise Salto Consultoria from April to August 2025, joining team calls to prospect potential leads. I'm comfortable working in English day to day, from technical documentation to collaborating with distributed teams."
+        "I learn best by shipping practical tools in Python, TypeScript, and Rust, from MCP servers and full-stack web applications to terminal simulators. I care about clear, well-tested, maintainable code.",
+        "I'm in the final stretch of my Computer Science degree at Universidade Veiga de Almeida and spent time as a trainee at the junior enterprise Salto Consultoria from April to August 2025, joining team calls to prospect leads. I'm comfortable working in English day to day, from technical documentation to collaborating with distributed teams."
       ],
       "educationLabel": "Education",
       "educationValue": "Computer Science (exp. mid-2027)",
@@ -144,7 +144,7 @@
     },
     "education": {
       "title": "Education",
-      "cycleLabel": "IN PROGRESS // ~3 COURSES LEFT",
+      "cycleLabel": "IN PROGRESS // EXPECTED MID-2027",
       "focusLabel": "Topics & Practice",
       "focusAreas": [
         "Applied AI & MCP Tooling",

@@ -20,11 +20,11 @@
 
 ## Overview
 
-Bilingual (`pt-BR` / `en`) software engineering portfolio with a dark technical-editorial layout, custom 2D Canvas black hole simulation, interactive SVG project schematics, and ATS-friendly downloadable resumes.
+Bilingual (`pt-BR` / `en`) software engineering portfolio with a dark technical-editorial layout, custom 2D Canvas black hole simulation, and interactive SVG project schematics.
 
 ## Highlights
 
-- **Bilingual i18n (`next-intl`):** Localized copy, metadata, Open Graph banners, and locale-matched PDF resumes (`/pedro-novais-cv.pdf` and `/pedro-novais-cv-en.pdf`).
+- **Bilingual i18n (`next-intl`):** Localized copy, metadata, and Open Graph banners (`pt-BR` and `en`).
 - **2D Canvas Engines:** Custom geodesic black hole simulation (`BlackHoleCanvas`, ASCII / Half-Block modes) and pointer-reactive dot grid (`GravitationalGrid`) with `prefers-reduced-motion` support.
 - **Project Showcase:** Interactive domain SVG schematics (`ProjectSchematic`) paired with live captures.
 - **Motion:** GSAP ScrollTrigger choreography scoped via `gsap.matchMedia()`.
@@ -37,7 +37,7 @@ components/         # Canvas engines, SVG schematics, and page sections
 i18n/               # next-intl routing and request config
 lib/                # Portfolio config, skill matrix, and motion helpers
 messages/           # pt-BR.json and en.json translations
-public/             # Project captures, OG banners, favicons, and ATS CVs
+public/             # Project captures, OG banners, and favicons
 ```
 
 ## Local Development
