@@ -15,8 +15,9 @@ import {
 import { PORTFOLIO_CONFIG } from "@/lib/config";
 
 const NAV_LINKS = [
-  { href: "#projects", id: "projects", key: "projects" },
   { href: "#about", id: "about", key: "about" },
+  { href: "#experience", id: "experience", key: "experiences" },
+  { href: "#projects", id: "projects", key: "projects" },
   { href: "#skills", id: "skills", key: "skills" },
   { href: "#contact", id: "contact", key: "contact" },
 ] as const;

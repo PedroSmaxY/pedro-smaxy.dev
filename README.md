@@ -1,46 +1,46 @@
 <div align="center">
 
-<img src="./public/finai-dashboard.png" alt="FinAI Dashboard" width="100%" />
+<img src="./public/og-image-en.png" alt="Pedro Novais Portfolio Banner" width="100%" />
 
 # pedro-smaxy.dev
 
-**My personal portfolio, built with Next.js, TypeScript, Tailwind CSS, and GSAP.**
+**Personal engineering portfolio built with Next.js, TypeScript, Tailwind CSS, and GSAP.**
 
-[![Live](https://img.shields.io/badge/Live-pedro--smaxy--dev.vercel.app-FF4D00?style=flat-square&logo=vercel&logoColor=white)](https://pedro-smaxy-dev.vercel.app/en)
+[![Live Demo](https://img.shields.io/badge/Live-pedro--smaxy--dev.vercel.app-FF4D00?style=flat-square&logo=vercel&logoColor=white)](https://pedro-smaxy-dev.vercel.app/en)
 [![Next.js](https://img.shields.io/badge/Next.js-16.4.6-0A0B0D?style=flat-square&logo=nextdotjs)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19.3-0A0B0D?style=flat-square&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0-0A0B0D?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-EDEAE2?style=flat-square)](./LICENSE)
 
-[English](https://pedro-smaxy-dev.vercel.app/en) · [Português](https://pedro-smaxy-dev.vercel.app/pt-BR) · [GitHub](https://github.com/PedroSmaxY) · [LinkedIn](https://www.linkedin.com/in/pedrohenriquenv/)
+[Live (`/en`)](https://pedro-smaxy-dev.vercel.app/en) · [Versão em Português (`/pt-BR`)](https://pedro-smaxy-dev.vercel.app/pt-BR) · [GitHub (@PedroSmaxY)](https://github.com/PedroSmaxY)
 
 </div>
 
 ---
 
-## About this site
+## Overview
 
-I'm Pedro Novais, a developer in Brazil in the final stretch of a Computer Science degree. This bilingual site is a showcase of things I've built: ABNT Copilot MCP, FinAI Dashboard (co-built with Deborah Goulart), FURIA CS2 FanBot, an insurance workflow automation, and a Rust Solar System simulator.
+Bilingual (`pt-BR` / `en`) software engineering portfolio with a dark technical-editorial layout, custom 2D Canvas black hole simulation, interactive SVG project schematics, and ATS-friendly downloadable resumes.
 
 ## Highlights
 
-- **Bilingual i18n (`next-intl`):** Portuguese and English copy and metadata.
-- **Project showcase:** Real screenshots where available, plus interactive SVG schematics.
-- **Canvas work:** A custom black hole simulation and pointer-reactive dot grid, with `prefers-reduced-motion` support.
+- **Bilingual i18n (`next-intl`):** Localized copy, metadata, Open Graph banners, and locale-matched PDF resumes (`/pedro-novais-cv.pdf` and `/pedro-novais-cv-en.pdf`).
+- **2D Canvas Engines:** Custom geodesic black hole simulation (`BlackHoleCanvas`, ASCII / Half-Block modes) and pointer-reactive dot grid (`GravitationalGrid`) with `prefers-reduced-motion` support.
+- **Project Showcase:** Interactive domain SVG schematics (`ProjectSchematic`) paired with live captures.
 - **Motion:** GSAP ScrollTrigger choreography scoped via `gsap.matchMedia()`.
 
-## Project structure
+## Project Structure
 
 ```text
-app/[locale]/       # App Router layout, metadata, and page
-components/         # Canvas, schematics, and page sections
+app/[locale]/       # App Router layout, metadata, and 12-column page
+components/         # Canvas engines, SVG schematics, and page sections
 i18n/               # next-intl routing and request config
-lib/                # Portfolio config and motion helpers
-messages/           # pt-BR.json and en.json copy
-public/             # Project screenshots and site assets
+lib/                # Portfolio config, skill matrix, and motion helpers
+messages/           # pt-BR.json and en.json translations
+public/             # Project captures, OG banners, favicons, and ATS CVs
 ```
 
-## Local development
+## Local Development
 
 ```bash
 pnpm install

@@ -48,7 +48,7 @@ export async function generateMetadata({
   const siteName = t("openGraph.siteName");
 
   const baseUrl = "https://pedro-smaxy-dev.vercel.app";
-  const ogImagePath = "/finai-dashboard.png";
+  const ogImagePath = locale === "en" ? "/og-image-en.png" : "/og-image.png";
 
   return {
     title,
@@ -80,9 +80,9 @@ export async function generateMetadata({
       images: [
         {
           url: `${baseUrl}${ogImagePath}`,
-          width: 1440,
-          height: 810,
-          alt: `${shortName} - FinAI Dashboard`,
+          width: 1200,
+          height: 630,
+          alt: `${shortName} - Portfolio Open Graph Image`,
           type: "image/png",
         },
       ],
