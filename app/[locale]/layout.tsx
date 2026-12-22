@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { Instrument_Serif, Archivo, JetBrains_Mono } from "next/font/google";
-import { NextIntlClientProvider } from "next-intl";
-import { getMessages, getTranslations } from "next-intl/server";
+import { hasLocale, NextIntlClientProvider } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import "./globals.css";
 import { PORTFOLIO_CONFIG } from "@/lib/config";
+import { routing } from "@/i18n/routing";
 
 const instrumentSerif = Instrument_Serif({
   subsets: ["latin"],
@@ -27,12 +29,19 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
 export async function generateMetadata({
   params,
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { locale } = await params;
+  const { locale: rawLocale } = await params;
+  const locale = hasLocale(routing.locales, rawLocale)
+    ? rawLocale
+    : routing.defaultLocale;
   const t = await getTranslations({ locale, namespace: "portfolio.metadata" });
 
   // Extract personal and links information from the config
@@ -105,13 +114,12 @@ export async function generateMetadata({
 export default async function RootLayout({
   children,
   params,
-}: Readonly<{
-  children: React.ReactNode;
-  params: Promise<{ locale: string }>;
-}>) {
-  const messages = await getMessages();
-
+}: LayoutProps<"/[locale]">) {
   const { locale } = await params;
+
+  if (!hasLocale(routing.locales, locale)) {
+    notFound();
+  }
 
   return (
     <html
@@ -119,9 +127,7 @@ export default async function RootLayout({
       className={`${instrumentSerif.variable} ${archivo.variable} ${jetbrainsMono.variable} dark scroll-smooth`}
     >
       <body className="bg-[#0A0B0D] text-[#EDEAE2] font-sans antialiased">
-        <NextIntlClientProvider messages={messages}>
-          {children}
-        </NextIntlClientProvider>
+        <NextIntlClientProvider>{children}</NextIntlClientProvider>
       </body>
     </html>
   );
