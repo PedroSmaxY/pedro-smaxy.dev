@@ -26,15 +26,21 @@ test("pt-BR and en translation files have identical key structure", () => {
   assert.deepEqual(collectKeyPaths(pt), collectKeyPaths(en));
 });
 
-test("projects arrays match in length across locales", () => {
+test("experiences and projects arrays match in length across locales", () => {
+  assert.equal(
+    pt.portfolio.experiences.items.length,
+    en.portfolio.experiences.items.length
+  );
   assert.equal(
     pt.portfolio.projects.items.length,
     en.portfolio.projects.items.length
   );
 });
 
-test("all referenced project images exist in public/", () => {
+test("all referenced project images and CVs exist in public/", () => {
   const publicDir = path.join(root, "public");
+  assert.ok(fs.existsSync(path.join(publicDir, "pedro-novais-cv.pdf")));
+  assert.ok(fs.existsSync(path.join(publicDir, "pedro-novais-cv-en.pdf")));
 
   for (const item of pt.portfolio.projects.items) {
     if (item.image) {
