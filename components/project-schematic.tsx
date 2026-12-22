@@ -4,7 +4,7 @@ export type ProjectPreviewData = {
   title: string;
   image?: string;
   terminalPreview?: string[];
-  period?: string;
+  period: string;
 };
 
 type SchematicProps = {
@@ -222,7 +222,7 @@ function SolarSystemSchematic({ lines }: { lines?: string[] }) {
         >
           <SvgHudHeader
             left="AstroEngine · Solar System › Saturn · 285000 km"
-            right="Half-Block · terminal rendering"
+            right="Half-Block (HD) · LIVE (1.0x) · 600 FPS"
           />
 
           {/* Outer Observatory Azimuthal Graduated Ring */}
@@ -387,8 +387,8 @@ function FinAISchematic({ lines }: { lines?: string[] }) {
       y: 42,
     },
     {
-      title: "Assistente com Gemini (SSE)",
-      sub: "Chat com a chave do usuário",
+      title: "Consultor IA CFP® (SSE)",
+      sub: "Diagnóstico & Chat Tempo Real",
       y: 88,
     },
     {
@@ -408,8 +408,8 @@ function FinAISchematic({ lines }: { lines?: string[] }) {
           aria-hidden="true"
         >
           <SvgHudHeader
-            left="FINAI // PERSONAL FINANCE"
-            right="OFX/CSV · OCR · GEMINI BYOK"
+            left="FINAI // FINANCIAL INTELLIGENCE & WEALTH · SDD"
+            right="BYOK AES-256-GCM · LGPD ZERO-PII · 434 TESTS"
           />
 
           {/* Column 1: Statement Ingestion & LGPD Privacy */}
@@ -612,7 +612,7 @@ function FinAISchematic({ lines }: { lines?: string[] }) {
             textAnchor="middle"
             className="fill-[#9A968E] font-mono text-[7px]"
           >
-            Gemini assistant · SSE stream
+            Cache 24h · -95% Tokens (&lt;15ms)
           </text>
 
           {/* Column 3: Product Modules */}
@@ -666,14 +666,14 @@ function FinAISchematic({ lines }: { lines?: string[] }) {
 
           <SvgBottomMetrics
             items={[
-              "IMPORT: OFX/CSV",
-              "AI: GEMINI VIA SSE",
-              "STACK: NEXT.JS + FASTIFY",
+              "INGEST: OFX/CSV (LGPD CLEAN)",
+              "AI: GEMINI SSE + CACHE 24H",
+              "QUALITY: 434 VITEST · 17 SPECS",
             ]}
           />
         </svg>
       </div>
-      <TerminalStrip command={lines?.[0] ?? "OFX/CSV import -> duplicate detection"} />
+      <TerminalStrip command={lines?.[0] ?? "$ spec-kit --verify finai"} />
     </div>
   );
 }
@@ -696,8 +696,8 @@ function AbntMcpSchematic({ lines }: { lines?: string[] }) {
           aria-hidden="true"
         >
           <SvgHudHeader
-            left="ABNT_MCP // ACADEMIC DOCUMENT TOOLS"
-            right="19 TOOLS · 3 PROMPTS · 8 RESOURCES"
+            left="ABNT_MCP // NORMATIVE ACADEMIC COMPILER · FASTMCP 4.1.3"
+            right="19 TOOLS · 80 TESTS (87% COV) · TYPST / LATEX"
           />
 
           {/* Column 1: AI Client & Scientific Index */}
@@ -1444,48 +1444,7 @@ function FuriaSchematic() {
   );
 }
 
-function InsuranceSchematic({ lines }: { lines?: string[] }) {
-  return (
-    <div className="absolute inset-0 flex flex-col justify-between bg-[#07080A] dot-matrix">
-      <div className="relative flex-1 flex items-center justify-center p-3 sm:p-4">
-        <svg
-          data-schematic-canvas
-          viewBox="0 0 560 220"
-          className="w-full h-full max-h-[220px]"
-          aria-hidden="true"
-        >
-          <SvgHudHeader
-            left="SEGUROS FLEET // SPREADSHEET TO WEB FORM"
-            right="PYTHON AUTOMATION"
-          />
-          <rect x="36" y="52" width="170" height="118" fill="#0F1013" stroke="#EDEAE2" strokeOpacity="0.22" />
-          {[0, 1, 2, 3].map((row) => (
-            <g key={row}>
-              <line x1="36" y1={82 + row * 30} x2="206" y2={82 + row * 30} stroke="#EDEAE2" strokeOpacity="0.12" />
-              <line x1={92 + row * 38} y1="52" x2={92 + row * 38} y2="170" stroke="#EDEAE2" strokeOpacity="0.12" />
-            </g>
-          ))}
-          <text x="121" y="72" textAnchor="middle" className="fill-[#EDEAE2] font-mono text-[9px]">SPREADSHEET</text>
-          <path d="M226 111 H322" stroke="#FF4D00" strokeWidth="2" />
-          <path d="M322 111 L308 103 V119 Z" fill="#FF4D00" />
-          <text x="274" y="96" textAnchor="middle" className="fill-[#FF8A4C] font-mono text-[8px]">PYTHON</text>
-          <rect x="354" y="52" width="170" height="118" fill="#0F1013" stroke="#EDEAE2" strokeOpacity="0.22" />
-          {[0, 1, 2].map((row) => (
-            <g key={row}>
-              <rect x="374" y={72 + row * 34} width="130" height="18" fill="#050608" stroke="#EDEAE2" strokeOpacity="0.18" />
-              <line x1="384" y1={81 + row * 34} x2={442 + row * 18} y2={81 + row * 34} stroke="#FF8A4C" strokeOpacity="0.75" />
-            </g>
-          ))}
-          <text x="439" y="72" textAnchor="middle" className="fill-[#EDEAE2] font-mono text-[9px]">WEB FORM</text>
-          <SvgBottomMetrics items={["INPUT: SPREADSHEET", "AUTOMATION: PYTHON", "OUTPUT: FILLED FORM"]} />
-        </svg>
-      </div>
-      <TerminalStrip command={lines?.[0] ?? "spreadsheet -> Python automation"} />
-    </div>
-  );
-}
-
-type ProjectKind = "black-hole" | "solar-system" | "abnt-mcp" | "furia" | "finai" | "insurance";
+type ProjectKind = "black-hole" | "solar-system" | "abnt-mcp" | "furia" | "finai";
 
 function resolveProjectKind(title: string): ProjectKind {
   const normalized = title.toLowerCase();
@@ -1493,7 +1452,6 @@ function resolveProjectKind(title: string): ProjectKind {
   if (normalized.includes("solar system")) return "solar-system";
   if (normalized.includes("abnt")) return "abnt-mcp";
   if (normalized.includes("furia")) return "furia";
-  if (normalized.includes("insurance") || normalized.includes("seguros fleet")) return "insurance";
   return "finai";
 }
 
@@ -1509,7 +1467,5 @@ export function ProjectSchematic({ project }: SchematicProps) {
       return <FuriaSchematic />;
     case "finai":
       return <FinAISchematic lines={project.terminalPreview} />;
-    case "insurance":
-      return <InsuranceSchematic lines={project.terminalPreview} />;
   }
 }
