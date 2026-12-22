@@ -15,9 +15,9 @@ export type Project = {
   image?: string;
   terminalPreview?: string[];
   tech: string[];
-  github?: string;
+  github: string;
   live?: string;
-  period?: string;
+  period: string;
 };
 
 const SCRAMBLE_CHARS = "0123456789ABCDEF/#_";
@@ -488,11 +488,9 @@ export function Projects() {
                     <h3 className="font-serif text-3xl text-[#EDEAE2]">
                       {selected.title}
                     </h3>
-                    {selected.period ? (
-                      <span className="font-mono text-xs text-[#9A968E] tabular-nums">
-                        {selected.period}
-                      </span>
-                    ) : null}
+                    <span className="font-mono text-xs text-[#9A968E] tabular-nums">
+                      {selected.period}
+                    </span>
                   </div>
 
                   <p
@@ -521,18 +519,16 @@ export function Projects() {
                   data-proj-actions
                   className="min-h-[42px] flex flex-wrap items-center gap-3 pt-2"
                 >
-                  {selected.github ? (
-                    <a
-                      href={selected.github}
+                  <a
+                    href={selected.github}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 px-4 py-2 border border-[#EDEAE2]/20 hover:border-[#FF4D00] font-mono text-xs text-[#EDEAE2] transition-colors"
                   >
                     <GithubLogoIcon className="h-4 w-4" />
                     {labels.code}
-                      <ArrowUpRight className="h-3.5 w-3.5 text-[#FF4D00]" />
-                    </a>
-                  ) : null}
+                    <ArrowUpRight className="h-3.5 w-3.5 text-[#FF4D00]" />
+                  </a>
                   {selected.live ? (
                     <a
                       href={selected.live}
@@ -625,9 +621,8 @@ export function Projects() {
                       ))}
                     </div>
                     <div className="flex flex-wrap items-center gap-3">
-                      {project.github ? (
-                        <a
-                          href={project.github}
+                      <a
+                        href={project.github}
                         target="_blank"
                         rel="noopener noreferrer"
                         tabIndex={isOpen ? 0 : -1}
@@ -635,9 +630,8 @@ export function Projects() {
                       >
                         <GithubLogoIcon className="h-4 w-4" />
                         {labels.code}
-                          <ArrowUpRight className="h-3.5 w-3.5 text-[#FF4D00]" />
-                        </a>
-                      ) : null}
+                        <ArrowUpRight className="h-3.5 w-3.5 text-[#FF4D00]" />
+                      </a>
                       {project.live ? (
                         <a
                           href={project.live}
